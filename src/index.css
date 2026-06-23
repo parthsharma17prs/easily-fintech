@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', sans-serif;
+
+  --color-fintech-primary: #121A1A; /* Very dark green/black */
+  --color-fintech-accent: #C2F970; /* Lime green */
+  --color-fintech-surface: #1E2929; /* Dark surface */
+  --color-fintech-bg: #F8FAF9; /* Off-white background */
+  --color-fintech-gray: #7A8C8C; /* Muted gray */
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-fintech-bg);
+  color: var(--color-fintech-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--color-fintech-accent);
+  color: var(--color-fintech-primary);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+}
+
+.dark-glass {
+  background: rgba(30, 41, 41, 0.8);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #121A1A 0%, #3a5c5c 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
